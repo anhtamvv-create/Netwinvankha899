@@ -1,0 +1,13 @@
+{
+  "name": "Tài Xỉu MD5",
+  "short_name": "Tài Xỉu",
+  "description": "Bàn cược Tài Xỉu 3 xúc xắc — phiên 30 giây, minh bạch MD5.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0508",
+  "theme_color": "#12060b",
+  "icons": [
+    { "src": "assets/img/logo.png", "sizes": "378x141", "type": "image/png", "purpose": "any" }
+  ]
+}
